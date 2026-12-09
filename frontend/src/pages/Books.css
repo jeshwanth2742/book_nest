@@ -1,0 +1,21 @@
+.bn-books-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bn-space-4);
+  margin-bottom: var(--bn-space-5);
+  flex-wrap: wrap;
+}
+
+.bn-books-page__layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: var(--bn-space-6);
+  align-items: start;
+}
+
+.bn-filter-panel h4 { margin-bottom: var(--bn-space-3); }
+
+@media (max-width: 800px) {
+  .bn-books-page__layout { grid-template-columns: 1fr; }
+}

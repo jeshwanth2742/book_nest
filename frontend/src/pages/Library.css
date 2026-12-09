@@ -1,0 +1,28 @@
+.bn-library-subtitle { color: var(--bn-ink-soft); margin-bottom: var(--bn-space-5); }
+
+.bn-library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--bn-space-4);
+}
+
+.bn-library-item {
+  color: inherit;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bn-library-item:hover { text-decoration: none; }
+
+.bn-library-item__cover {
+  aspect-ratio: 3/4;
+  border-radius: var(--bn-radius-sm);
+  overflow: hidden;
+  box-shadow: var(--bn-shadow-sm);
+  transition: transform 0.15s ease;
+}
+.bn-library-item:hover .bn-library-item__cover { transform: translateY(-3px); }
+.bn-library-item__cover svg { width: 100%; height: 100%; display: block; }

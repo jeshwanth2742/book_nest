@@ -1,0 +1,27 @@
+.bn-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top left, #F3E3CC 0%, var(--bn-bg) 60%);
+  padding: var(--bn-space-4);
+}
+
+.bn-auth-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.bn-auth-subtitle {
+  color: var(--bn-ink-soft);
+  margin-bottom: var(--bn-space-5);
+}
+
+.bn-auth-hint {
+  font-size: 0.8rem;
+  color: var(--bn-ink-soft);
+  background: var(--bn-surface-alt);
+  padding: var(--bn-space-2) var(--bn-space-3);
+  border-radius: var(--bn-radius-sm);
+}
+.bn-auth-hint code { font-size: 0.78rem; }

@@ -1,0 +1,18 @@
+.bn-cart-page { max-width: 720px; }
+
+.bn-cart-summary {
+  margin-top: var(--bn-space-5);
+}
+
+.bn-cart-summary__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  margin-bottom: var(--bn-space-2);
+}
+
+.bn-cart-summary__note {
+  font-size: 0.82rem;
+  color: var(--bn-ink-soft);
+  margin-bottom: var(--bn-space-4);
+}

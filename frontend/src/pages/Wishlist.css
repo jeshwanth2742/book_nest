@@ -1,0 +1,27 @@
+.bn-wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--bn-space-5);
+}
+
+.bn-wishlist-card { overflow: hidden; }
+.bn-wishlist-card__cover { display: block; aspect-ratio: 3/4; }
+.bn-wishlist-card__cover svg { width: 100%; height: 100%; display: block; }
+
+.bn-wishlist-card__body {
+  padding: var(--bn-space-3) var(--bn-space-4) var(--bn-space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bn-wishlist-card__author, .bn-wishlist-card__price {
+  font-size: 0.82rem;
+  color: var(--bn-ink-soft);
+}
+
+.bn-wishlist-card__actions {
+  display: flex;
+  gap: var(--bn-space-2);
+  margin-top: var(--bn-space-2);
+}

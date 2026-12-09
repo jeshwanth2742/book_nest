@@ -1,0 +1,8 @@
+com\booknest\AuthenticationTests.class
+com\booknest\OrderTests.class
+com\booknest\AbstractIntegrationTest.class
+com\booknest\BookApiTests.class
+com\booknest\CartTests.class
+com\booknest\AbstractIntegrationTest$1.class
+com\booknest\ChatTests.class
+com\booknest\RecommendationTests.class
